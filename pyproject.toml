@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iflow-mcp_mohamed-hanfy_codeforces-mcp"
+version = "0.1.0"
+description = "A Model Context Protocol (MCP) server that provides seamless access to the Codeforces API"
+authors = [
+    {name = "mohamed-hanfy", email = "mohamed-hanfy@example.com"}
+]
+dependencies = [
+    "httpx",
+    "mcp"
+]
+requires-python = ">=3.8"
+
+[project.scripts]
+codeforces-mcp = "src.codeforces_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
